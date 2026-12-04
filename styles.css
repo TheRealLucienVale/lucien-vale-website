@@ -111,3 +111,27 @@
   .book-stage{min-height:440px;}
   .book-stage .book-cover-image{height:360px;}
 }
+/* LUCIEN VALE — OFFICIAL LOGO */
+
+.wordmark {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.wordmark-logo {
+  display: block;
+  width: 76px;
+  height: 76px;
+  object-fit: contain;
+  border-radius: 50%;
+}
+
+/* Mobile header logo */
+@media (max-width: 650px) {
+  .wordmark-logo {
+    width: 58px;
+    height: 58px;
+  }
+}

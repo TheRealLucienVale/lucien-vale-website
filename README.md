@@ -72,3 +72,19 @@ Cloudflare Pages has a free tier suitable for this static site. Your domain regi
 - Add the confirmed author Instagram URL.
 - Add a privacy-conscious newsletter signup only after selecting a provider.
 - Add a separate Poetry archive as more work is approved for publication.
+
+
+## Editorial structure update
+
+The site now follows the original Airo website's content structure while retaining the existing dark emerald visual system:
+- About / author statement
+- On Writing
+- Recurring Themes
+- Poetry Archive
+- The Literature / collection story and reader invitation
+- Newsletter
+- Contact
+
+The archive currently includes the nine poem titles and excerpts legible in the supplied screenshots. Add the remaining titles and approved excerpts from the full original archive when available.
+
+The newsletter and website contact form are not connected to a service yet. The contact section uses the published direct email link. Connect a mailing-list provider before enabling subscriptions.

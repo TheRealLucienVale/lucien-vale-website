@@ -4,3 +4,110 @@
 @media(max-width:900px){.section-shell{padding-left:8vw;padding-right:8vw}.hero{grid-template-columns:1fr 1fr;gap:4vw}.hero-art{height:400px}.book-feature{gap:7vw}.theme-grid{grid-template-columns:repeat(2,1fr)}.theme-grid article:nth-child(2){border-right:0}.theme-grid article:nth-child(3){padding-left:0;border-top:1px solid var(--line)}.theme-grid article:nth-child(4){border-top:1px solid var(--line)}} 
 @media(max-width:650px){.site-header{height:70px;padding:0 6vw}.menu-toggle{display:flex;flex-direction:column;gap:6px;padding:10px}.menu-toggle span{width:22px;height:1px;background:var(--mint)}.nav{display:none;position:absolute;top:69px;left:0;right:0;background:#091c19;padding:25px 7vw 30px;flex-direction:column;align-items:flex-start;gap:22px;border-bottom:1px solid var(--line)}.nav.open{display:flex}.section-shell{padding-left:7vw;padding-right:7vw}.hero{padding-top:75px;min-height:auto;grid-template-columns:1fr;gap:42px}.hero h1{font-size:60px}.hero-art{height:350px}.hero-signature{margin-top:48px}.hero-bottom{font-size:7px;gap:10px}.manifesto,.collection,.poetry,.about,.themes{padding-top:85px;padding-bottom:90px}.manifesto-grid,.book-feature,.about{grid-template-columns:1fr;gap:45px}.manifesto h2,.section-heading h2{font-size:48px}.manifesto-copy{max-width:none}.section-heading{margin-bottom:35px}.book-stage{min-height:450px}.book{transform:scale(.9)}.book-details{max-width:none}.poem-card{padding:28px 24px 24px}.poem-meta{gap:20px;flex-wrap:wrap}.poem-card blockquote{font-size:23px;margin:48px 0}.about-art{height:330px;order:2}.about-copy{order:1}.theme-grid article{padding:24px 15px 24px 0}.theme-grid article+article{padding-left:15px}.theme-grid article:nth-child(3){padding-left:0}.theme-grid h3{font-size:22px}.contact{padding-top:90px}.contact .button{margin-bottom:85px}.contact-bottom{flex-wrap:wrap;gap:14px}.site-footer{padding:24px 7vw;gap:14px;flex-wrap:wrap}.site-footer>span{font-size:7px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+/* Editorial structure adapted from the original Airo website; existing visual system retained. */
+.legacy-hero{grid-template-columns:1fr 1fr;gap:7vw;padding-top:100px;padding-bottom:35px;min-height:650px}
+.legacy-hero h1{font-size:clamp(48px,5.2vw,76px)}
+.hero-kicker{font:11px var(--mono);letter-spacing:.15em;color:var(--muted);margin:-5px 0 28px}
+.legacy-hero .hero-lede{max-width:560px}
+.legacy-book-art{display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at center,rgba(175,104,38,.26),rgba(8,25,22,.1) 65%),#0b1916}
+.legacy-book-art .book{transform:rotate(-2deg);background:linear-gradient(145deg,#342514,#111b15 55%,#090f0d);border-color:rgba(203,157,81,.65)}
+.legacy-book-art .book-title em{color:#d6ad62}
+.legacy-book-art .book-rule{background:#b98a45}
+.legacy-book-art .book-star{color:#c49a53}
+.legacy-section{scroll-margin-top:90px}
+.legacy-copy h2{font-size:clamp(48px,5vw,72px);color:#c49a53}
+.legacy-italic{font:italic 20px/1.7 var(--serif);color:var(--muted);max-width:720px}
+.legacy-subheading{font:400 clamp(25px,3vw,36px)/1.25 var(--serif);color:#c49a53;margin:36px 0 18px}
+.legacy-copy p:not(.eyebrow){color:var(--muted);max-width:650px}
+.legacy-copy .legacy-italic{color:var(--muted);font-size:20px}
+.legacy-quote{font:italic 24px/1.5 var(--serif)!important;color:var(--green)!important;border-left:2px solid var(--green);padding-left:22px}
+.legacy-section .manifesto-grid{align-items:start}
+.legacy-section .manifesto-grid h2{font-size:clamp(42px,5vw,68px)}
+.legacy-section .manifesto-copy p{color:var(--muted)}
+.legacy-section .theme-grid{grid-template-columns:repeat(2,1fr);border:0;gap:22px}
+.legacy-section .theme-grid article{padding:25px 28px;background:rgba(184,229,203,.055);border:1px solid var(--line);min-height:190px}
+.legacy-section .theme-grid article+article{padding-left:28px}
+.legacy-section .theme-grid h3{color:var(--green);font-size:24px;margin:16px 0 10px}
+.legacy-section .theme-grid p{font-size:14px}
+.archive-intro{font:italic 16px var(--serif);color:var(--muted);margin-top:14px}
+.archive-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.archive-card{display:block;min-height:190px;padding:25px 27px;background:rgba(184,229,203,.045);border:1px solid rgba(184,229,203,.1);text-decoration:none;transition:transform .2s,border-color .2s,background .2s}
+.archive-card:hover{transform:translateY(-4px);border-color:rgba(107,198,160,.45);background:rgba(184,229,203,.075)}
+.archive-card>span{font:9px var(--mono);letter-spacing:.15em;color:#b98a45}
+.archive-card h3{font:400 21px/1.3 var(--serif);color:var(--green);margin:20px 0 12px}
+.archive-card p{font:italic 15px/1.5 var(--serif);color:var(--muted);margin:0}
+.poetry-note{max-width:700px;margin-left:auto;margin-right:auto;line-height:1.7}
+#literature .section-heading{margin-bottom:35px}
+#literature .book-feature{align-items:start}
+#literature .book-stage{min-height:460px}
+#literature .book-details{max-width:680px;color:var(--muted)}
+#literature .book-details .book-description{font:22px/1.6 var(--serif);color:var(--muted)}
+.reader-invitation{text-align:center;max-width:760px;margin:95px auto 65px;padding:60px 35px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.reader-invitation p{color:var(--muted);line-height:1.8}
+.reader-invitation .legacy-italic{color:var(--green);margin:20px auto}
+.publication-card{max-width:390px;margin:0 auto;padding:28px 32px;background:rgba(184,229,203,.06);border:1px solid var(--line)}
+.publication-card .eyebrow{margin-bottom:18px}
+.publication-card dl{margin:0}
+.publication-card dt{font:9px var(--mono);letter-spacing:.14em;color:var(--green);margin-top:17px}
+.publication-card dd{margin:5px 0 0;color:#c49a53;font:17px var(--serif)}
+.newsletter{text-align:center;background:#0a1d1a;padding-top:110px;padding-bottom:120px}
+.newsletter>h2{font-size:clamp(48px,6vw,76px);color:#c49a53}
+.newsletter>.legacy-italic{margin:0 auto 60px}
+.newsletter-layout{display:grid;grid-template-columns:1fr 1fr;gap:9vw;text-align:left;max-width:1000px;margin:0 auto}
+.newsletter-layout .legacy-subheading{margin-top:0}
+.newsletter-expect{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.newsletter-expect h4{font:400 19px var(--serif);color:var(--green);margin:0 0 10px}
+.newsletter-expect p,.newsletter-signup p{font-size:13px;color:var(--muted);line-height:1.8}
+.newsletter-signup{border-left:1px solid var(--line);padding-left:35px}
+.contact-details{display:grid;grid-template-columns:1fr 1fr;gap:10vw;text-align:left;max-width:1000px;margin:65px auto 100px}
+.contact-details p{color:var(--muted);line-height:1.8}
+.contact-details a:not(.button){color:var(--muted);text-decoration:none}
+.contact-form-note{border-left:1px solid var(--line);padding-left:35px}
+.contact-form-note .legacy-subheading{margin-top:0}
+.contact-form-note .button{margin:18px 0 0}
+@media(max-width:900px){
+ .legacy-hero{gap:4vw}.archive-grid{grid-template-columns:repeat(2,1fr)}
+ .newsletter-layout{gap:5vw}.newsletter-expect{grid-template-columns:1fr}
+}
+@media(max-width:650px){
+ .legacy-hero{grid-template-columns:1fr;padding-top:75px;gap:35px}
+ .legacy-hero h1{font-size:52px}.legacy-book-art{height:450px}
+ .legacy-section .theme-grid{grid-template-columns:1fr}
+ .legacy-section .theme-grid article+article{padding-left:28px}
+ .archive-grid{grid-template-columns:1fr}
+ .archive-card{min-height:145px}
+ .reader-invitation{margin:65px auto 45px;padding:40px 10px}
+ .newsletter-layout,.contact-details{grid-template-columns:1fr;gap:40px}
+ .newsletter-expect{grid-template-columns:1fr}
+ .newsletter-signup,.contact-form-note{border-left:0;border-top:1px solid var(--line);padding:35px 0 0}
+ .contact-details{margin:45px auto 75px}
+}
+
+
+/* Authentic cover artwork supplied for The Shape of What Remains */
+.book-cover-image{
+  display:block;
+  position:relative;
+  z-index:1;
+  height:390px;
+  width:auto;
+  max-width:min(100%, 254px);
+  object-fit:contain;
+  border:1px solid rgba(203,157,81,.72);
+  box-shadow:18px 20px 40px rgba(0,0,0,.48);
+}
+.legacy-book-art .book-cover-image{
+  height:min(440px, 92%);
+  max-width:calc(100% - 36px);
+  transform:rotate(-2deg);
+}
+.book-stage .book-cover-image{
+  height:390px;
+  max-width:calc(100% - 40px);
+}
+@media (max-width:700px){
+  .legacy-book-art .book-cover-image{height:min(420px, 90%);}
+  .book-stage{min-height:440px;}
+  .book-stage .book-cover-image{height:360px;}
+}

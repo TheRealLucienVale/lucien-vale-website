@@ -1,0 +1,68 @@
+
+.poem-reading-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 100px 30px 120px;
+  text-align: center;
+}
+
+.back-to-archive {
+  display: inline-block;
+  color: var(--green);
+  font: 10px var(--mono);
+  letter-spacing: .14em;
+  text-decoration: none;
+  margin-bottom: 65px;
+}
+
+.back-to-archive:hover {
+  color: var(--mint);
+}
+
+.poem-reading-page h1 {
+  font: 500 clamp(36px, 5vw, 62px)/1.2 var(--serif);
+  color: #c49a53;
+  margin: 20px 0 30px;
+}
+
+.poem-divider {
+  width: 65px;
+  height: 1px;
+  background: #c49a53;
+  margin: 35px auto 65px;
+}
+
+.poem-content {
+  font: 20px/1.9 var(--serif);
+  color: var(--ink);
+}
+
+.poem-stanza {
+  margin: 0 auto 38px;
+}
+
+.poem-line {
+  display: block;
+  min-height: 1.9em;
+}
+
+.poem-signature {
+  margin-top: 75px;
+  color: #c49a53;
+  font: italic 21px var(--serif);
+}
+
+.bottom-back {
+  margin-top: 65px;
+}
+
+@media(max-width:650px) {
+  .poem-reading-page {
+    padding: 70px 22px 90px;
+  }
+
+  .poem-content {
+    font-size: 18px;
+    line-height: 1.8;
+  }
+}

@@ -30,7 +30,119 @@ window.poems = {
   "i-would-find-you": {
     title: "I Would Find You",
     category: "POETRY",
-    stanzas: []
+stanzas: makeQuatrains(`
+If we met again as strangers..
+somewhere neither of us had ever been,
+under a sky that had never watched us,
+with different names,
+different stories,
+different lives..
+I think I would still find you.
+Not because I’d remember your face.
+Faces change.
+Years change them.
+Time softens some things
+and steals others.
+I might not remember your voice, either.
+But I think I’d recognize
+the quiet things.
+The way your presence
+changes the air around me.
+The strange familiarity
+of a laugh from across a room.
+The feeling of knowing
+someone I’ve never met.
+Maybe I’d pass you once
+and think nothing of it.
+Maybe twice.
+Maybe we’d become strangers
+who never knew
+we had once been everything
+to each other.
+But then you’d look at me..
+just for a second..
+and something buried
+somewhere deeper than memory
+would wake.
+Not a thought.
+Not a name.
+A feeling.
+Something ancient.
+Something certain.
+Something that would make my heart
+pause long enough
+to remember what my mind couldn’t.
+And I think,
+before I ever understood why,
+some quiet piece of me
+would whisper..
+“There you are.”
+And maybe I wouldn’t know
+what it meant.
+Maybe I’d spend years
+trying to explain
+why your eyes felt like somewhere
+I’d already been.
+Why your laugh sounded
+like a memory I couldn’t place.
+Why standing beside you
+felt strangely like coming home
+to a house I hadn’t seen
+in years.
+But I think I’d find you.
+I think I always would.
+Because some people
+are remembered by the mind.
+Some are remembered by the heart.
+And some..
+some are written so deeply
+into the parts of us
+that time, distance,
+different lives,
+different names,
+and even goodbye
+can’t teach us
+how to forget them.
+So if this life ever separates us
+far enough
+that we become strangers again,
+I won’t be afraid.
+Let the years change us.
+Let the world rename us.
+Let entire lifetimes
+stand between us.
+Let us become people
+neither of us recognizes.
+I’d still look for you.
+Not with my eyes.
+Not with memory.
+I’d look with whatever part of me
+loved you before I knew
+what forever meant.
+And when I finally found you..
+when the world somehow
+put you in front of me again..
+I think I’d just smile.
+Because somewhere beneath
+all the years we’ve lived,
+beneath everything we’ve lost,
+beneath every version of ourselves
+we became along the way,
+there would still be
+that one little piece of me
+that never needed to ask
+who you were.
+It would already know.
+It would simply whisper..
+“There you are.”
+`).map(stanza =>
+  stanza.map(line =>
+    line === "“There you are.”"
+      ? { text: line, emphasis: "italic" }
+      : line
+  )
+)
+  
   },
 
   "to-the-woman-who-grounds-the-sky": {

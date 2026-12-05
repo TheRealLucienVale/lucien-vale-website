@@ -33,3 +33,9 @@ Unzip the folder and open `index.html` in a browser. For the best preview, use a
 5. Upload the contents of this folder to the website root so `index.html` and the other page files sit at the root, and the `assets` folder remains alongside them.
 
 The website is static HTML, CSS, and JavaScript. No build step or framework is required.
+
+
+## Recent visual refinements
+- Larger teal/mint navigation links in the header and footer.
+- Homepage opens with the Lucien Vale author name and introductory statement.
+- The debut book feature now appears below the homepage section summaries.

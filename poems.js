@@ -243,11 +243,58 @@ then let it pull you back my way.
 
   },
 
-  "the-home-i-burned": {
-    title: "The Home I Burned",
-    category: "POETRY",
-    stanzas: []
-  },
+  
+"the-home-i-burned": {
+  title: "The Home I Burned",
+  category: "POETRY",
+  stanzas: makeQuatrains(`
+Losing you wasn’t just losing a lover.
+It was losing the only place that ever felt like home.. and knowing, with a clarity that doesn’t let me sleep, that I’m the one who burned it down.
+You were my best friend in the purest sense..
+not just laughter and memories, but truth.
+The kind that sees everything, and stays anyway.
+And I didn’t protect that.
+I let fear speak for me.
+I let pressure twist me into someone careless,
+someone dishonest, someone who chose short-term escape over long-term us.
+I lied when I should’ve been honest.
+I hid when I should’ve stood still and faced things.
+I made decisions that chipped away at trust..
+not all at once, but enough..
+enough to break something that didn’t deserve to be broken.
+And the hardest part is..
+I knew what you were while I had you.
+I knew you were rare.
+I knew you were peace.
+I knew you were the only future that ever felt certain.
+And I still failed you.
+That’s what stays with me.
+Not just the loss.. but the weight of knowing it didn’t have to happen this way.
+Because you didn’t leave something weak.
+You walked away from something I weakened.
+I don’t just miss your presence.
+I miss the version of me that existed when I was doing right by you.
+The one that didn’t have to carry this kind of regret in his chest.
+Now everything is quieter in the worst way.
+No warmth. No softness.
+Just reflection..
+and the echo of what I threw away.
+You were never just someone I loved.
+You were my alignment.
+My peace.
+My best friend.
+And losing you,
+is something I have to live with..
+not as something that happened to me..
+but as something I caused.
+If I could rewrite anything in this life,
+it wouldn’t be fate, or timing, or circumstance.
+It would be me.
+Because loving you was never the problem.
+Failing you was.
+`)
+},
+
 
   "shattered-in-the-storm": {
     title: "Shattered in the Storm",

@@ -345,7 +345,59 @@ I’m the reason you’ll cry.
   "the-absence-that-still-breathes": {
     title: "The Absence That Still Breathes",
     category: "POETRY",
-    stanzas: []
+    stanzas: makeQuatrains(`
+She didn’t leave in crashing waves,
+No slamming doors, no fights to save.
+No echoes screaming through the air,
+Just empty space where love was there.
+
+She didn’t run, she didn’t stay,
+She simply turned and walked away.
+Not looking back, not slowing stride,
+Not once to see me by her side.
+
+She says her path can’t make a place,
+No time to stop, no room for grace.
+As if love asks to stand so still,
+As if I ever asked her will.
+
+I never begged for her to stay,
+Just hoped she’d glance along the way.
+See me there.. step for step,
+Not behind, not misled.
+
+But maybe I was just a rest,
+A fleeting stop, a passing guest.
+She left her mark, then disappeared,
+A touch still burned, a love still seared.
+
+And maybe that is what cuts deep,
+Not just my words, but what they keep.
+That I loved her beyond the wise,
+Beyond the warnings, beyond goodbyes.
+
+And she felt it.. felt the weight,
+Felt the truth she’ll hesitate
+To name aloud, to claim as real,
+Afraid to drown in all she’d feel.
+
+So she walks, and I remain,
+A love still pulsing through the pain.
+A ghost that lingers in the air,
+Unseen, unfelt.. yet always there.
+
+For ghosts don’t haunt the ones who part,
+They cling to those who hide their heart.
+And though she’ll run, though time will test,
+She’ll feel this love.. just like the rest.
+
+Even in silence, even in space,
+Even in names she won’t embrace.
+For love like mine, it does not fade,
+It waits, it breathes, it never strays.
+
+Even when she does.
+`)
   },
 
   "love-tides": {

@@ -689,23 +689,73 @@ to be alive.
   },
 
   "2-40-am": {
-    title: "2:40 A.M.",
-    category: "POETRY",
-    stanzas: [
-      ["2:40 in the morning,", "awakened by a ghost;", "the kind that knows your history,", "the things that hurt the most."],
-      ["I recognize this feeling.", "I’ve worn it once before.", "Funny how the heart remembers", "what the mind tries to ignore."],
-      ["I played the same damn cards again,", "though I knew how they would fall;", "and wagered everything I had", "on the hand that held it all."],
-      ["I knew the cost, I saw the signs,", "yet still I played along;", "and lost the only hand in life", "I never thought I’d lose at all."],
-      ["Now the devil takes his place", "upon the shoulder where I lean,", "whispering all the things I fear,", "replaying all I’ve seen."],
-      ["And there I sit, caught in between", "the silence and the sound,", "wondering if I dare reach out", "when no answer will be found."],
-      ["Do I knock upon a closing door,", "or leave its memory be?", "Do I speak into the silence", "where her voice once answered me?"],
-      ["What good is reaching for a hand", "that no longer reaches back?", "What good is searching for a home", "when home is what I lack?"],
-      ["I know I cannot stay here,", "but leaving feels untrue;", "for how does one abandon", "the life that once felt like home?"],
-      ["How do I teach my heart to leave", "what every part still grieves?", "And how am I supposed to find my way", "when every road I take"],
-      ["leads back to what we couldn’t save?", {text:"I know I cannot stay.",emphasis:"bold"}, {text:"But God, I don’t know how to leave.",emphasis:"bold"}, "For the life I thought I’d live"],
-      ["is the very life I grieve.", "", "", ""]
-    ]
-  },
+  title: "2:40 A.M.",
+  category: "POETRY",
+  stanzas: makeQuatrains(`
+2:40 in the morning,
+awakened by a ghost;
+the kind that knows your history,
+the things that hurt the most.
+
+I recognize this feeling.
+I’ve worn it once before.
+Funny how the heart remembers
+what the mind tries to ignore.
+
+I played the same damn cards again,
+though I knew how they would fall;
+and wagered everything I had
+on the hand that held it all.
+
+I knew the cost, I saw the signs,
+yet still I played along;
+and lost the only hand in life
+I never thought I’d lose at all.
+
+Now the devil takes his place
+upon the shoulder where I lean,
+whispering all the things I fear,
+replaying all I’ve seen.
+
+And there I sit, caught in between
+the silence and the sound,
+wondering if I dare reach out
+when no answer will be found.
+
+Do I knock upon a closing door,
+or leave its memory be?
+Do I speak into the silence
+where her voice once answered me?
+
+What good is reaching for a hand
+that no longer reaches back?
+What good is searching for a home
+when home is what I lack?
+
+I know I cannot stay here,
+but leaving feels untrue;
+for how does one abandon
+the life that once felt like home?
+
+How do I teach my heart to leave
+what every part still grieves?
+And how am I supposed to find my way
+when every road I take
+
+leads back to what we couldn’t save?
+I know I cannot stay.
+But God, I don’t know how to leave.
+For the life I thought I’d live
+is the very life I grieve.
+`).map((stanza) =>
+    stanza.map((line) =>
+      line === "I know I cannot stay." ||
+      line === "But God, I don’t know how to leave."
+        ? { text: line, emphasis: "bold" }
+        : line
+    )
+  )
+},
 
   "a-cruel-kind-of-heaven": {
     title: "A Cruel Kind of Heaven",

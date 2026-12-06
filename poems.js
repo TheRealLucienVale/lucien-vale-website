@@ -425,7 +425,7 @@ Is made to last a lifetime through.
     title: "Infinite Love",
     category: "POETRY",
     stanzas: makeQuatrains(`
-You’re a drug I never wish to cure,
+You’re an addiction I never wish to cure,
 A fire in my veins, wild and pure.
 Each thought of you floods my heart anew,
 Overflowing with love, deep and true.

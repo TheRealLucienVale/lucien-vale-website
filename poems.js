@@ -811,7 +811,7 @@ when they are asked to describe you.
 `)
   },
 
-  "in-another-lifetime": {
+  "another-lifetime": {
     title: "In Another Lifetime",
     category: "POETRY",
     stanzas: makeQuatrains(`

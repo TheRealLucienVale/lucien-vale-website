@@ -148,7 +148,59 @@ It would simply whisper..
   "to-the-woman-who-grounds-the-sky": {
     title: "To the Woman Who Grounds the Sky",
     category: "POETRY",
-    stanzas: []
+    
+stanzas: makeQuatrains(`
+I have walked through silence louder than storms,
+waited in shadows where love never forms.
+But then you..barefoot, untamed, divine..
+stepped into my world, and made chaos align.
+
+You’re not just a place I come to for rest,
+you’re the breath in my lungs, the beat in my chest.
+You called me your grass..and I swear it’s true..
+‘Cause when you walk on me, I grow toward you.
+
+You ground me, girl, without pulling me down,
+you smile, and the moon forgets it should frown.
+You kiss me like time has never been cruel,
+like my name in your mouth makes forever a rule.
+
+You’re the reason I rise when the morning won’t start,
+the gravity pulse in the drum of my heart.
+But no..not gravity, not stars, not sky..
+You’re the earth where I land when I’m learning to fly.
+
+I’ve touched your body, but it’s your soul that I crave,
+I’ve watched you build peace in the midst of a wave.
+You let me in..God, how rare, how brave..
+and I swear on your heart, I know how to behave.
+
+You saw through my silence, my unsure disguise,
+and whispered me still with just one look in your eyes.
+Even when busy, or lost in your grind,
+you’ll stop just to kiss me, as if to remind..
+
+That I’m home. I’m enough. I’m where you feel free.
+And you? You are everything sacred to me.
+Like this morning..I left without making a sound,
+or so I believed as my feet kissed the ground.
+
+But you texted, “You’d get kicked out of ninja school.”
+And I laughed, feeling clumsy but caught in your rule.
+I said, “If I knew you were up, I’d have stolen a kiss,”
+and you answered, “Joke’s on you… can’t steal what I give.”
+
+That one line hit deeper than sleep ever could..
+‘Cause you love like a woman who’s sure that she should.
+So no, I don’t write this for claps or a crowd,
+I write ‘cause I’ve found where my soul speaks out loud.
+
+You are softness and storm, you are warmth and flame,
+and if love had a face, it would answer your name.
+And if ever you wonder, if doubt ever seeps..
+just read this, my love, and remember..it’s you who I keep.
+`)
+
   },
 
   "wreckage-of-us": {

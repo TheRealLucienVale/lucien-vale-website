@@ -403,7 +403,22 @@ Even when she does.
   "love-tides": {
     title: "Love Tides",
     category: "POETRY",
-    stanzas: []
+    stanzas: makeQuatrains(`
+Love is not a fleeting breeze,
+But the steady pull of ancient seas.
+It moves in rhythms, calm and vast,
+A melody that’s made to last.
+
+With every wrinkle, every line,
+Your hand in mine remains divine.
+The beauty lies in time we’ve spun,
+Two souls entwined, a work begun.
+
+So let the tides both rise and fall,
+We’ll stand together, through it all.
+For love that’s rooted, deep and true,
+Is made to last a lifetime through.
+`)
   },
 
   "infinite-love": {

@@ -206,7 +206,41 @@ just read this, my love, and remember..it’s you who I keep.
   "wreckage-of-us": {
     title: "Wreckage of Us",
     category: "POETRY",
-    stanzas: []
+   
+stanzas: makeQuatrains(`
+I saw the crash before it came,
+felt it whisper through my veins.
+The road was cracked, the sky was torn,
+but I was born to love the storm.
+
+I never swerved, I never slowed,
+never begged the brakes to hold.
+I gripped the wheel like I held you..
+too tight to stop, too lost to choose.
+
+The warning signs were painted red,
+but love was screaming in my head.
+I pressed the gas, I closed my eyes,
+if loving you meant my demise.
+
+And now the wreckage tells our tale,
+my body whole, my heart impaled.
+I let go first.. but not of you,
+I let go first so you’d hold too.
+
+But silence wraps around my chest,
+emptier now than death itself.
+And if the crash still calls your name,
+then let it pull you back my way.
+`).map(stanza =>
+  stanza.map(line =>
+    line === "I let go first so you’d hold too." ||
+    line === "then let it pull you back my way."
+      ? { text: line, emphasis: "bold" }
+      : line
+  )
+)
+
   },
 
   "the-home-i-burned": {

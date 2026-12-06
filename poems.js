@@ -296,11 +296,51 @@ Failing you was.
 },
 
 
-  "shattered-in-the-storm": {
-    title: "Shattered in the Storm",
-    category: "POETRY",
-    stanzas: []
-  },
+  
+"shattered-in-the-storm": {
+  title: "Shattered in the Storm",
+  category: "POETRY",
+  stanzas: makeQuatrains(`
+I am the storm that tore you apart,
+A tempest unleashed from a shattered heart.
+The skies bleed with the wounds I made,
+Each drop a promise that’s long decayed.
+I carved my soul into the clouds,
+Each thunderous roar, a scream unbowed.
+You never saw it.. did you even feel?
+The cracks in my skin that time couldn’t heal?
+I’m the flood that chokes the earth,
+Drowning the love, choking the worth.
+I gave you my veins, but you couldn’t see,
+You took my heart, but left it to bleed.
+The lightning strikes where I used to stand,
+But nothing’s left but blood on my hand.
+You walked away, and I stayed behind,
+But the storm didn’t fade; it tore my mind.
+I begged the sky to take me too,
+But it never did.. no, it stayed with you.
+And the rain falls harder..deeper, colder,
+I’m just a shadow getting bolder.
+You think you’ve forgotten, you think you’ve moved,
+But this storm inside me’s still the truth.
+I’m the sky cracking open, the lightning’s burn,
+I’m the ache in your chest, the twist, the turn.
+You’ll hear me in the silence, feel me in the sound,
+Even when you think you’ve buried me underground.
+I’m the storm you can’t outrun, the ache you’ll regret,
+I’m the ghost of your love, the wound you’ll never forget.
+Because I bled for you.. bled without end,
+And now you’re the one I’ll never bend.
+You’ll feel it forever, you’ll feel me inside,
+Like the storm you denied, the one you can’t hide.
+The knife’s broken now\\.. shattered, undone,
+But I am still bleeding, I am still the one.
+So let the rain fall, let it bury the sky..
+‘Cause when you think of me, girl,
+I’m the reason you’ll cry.
+`)
+},
+
 
   "the-absence-that-still-breathes": {
     title: "The Absence That Still Breathes",

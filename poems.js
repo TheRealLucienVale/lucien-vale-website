@@ -424,7 +424,30 @@ Is made to last a lifetime through.
   "infinite-love": {
     title: "Infinite Love",
     category: "POETRY",
-    stanzas: []
+    stanzas: makeQuatrains(`
+You’re a drug I never wish to cure,
+A fire in my veins, wild and pure.
+Each thought of you floods my heart anew,
+Overflowing with love, deep and true.
+
+To face tomorrow without your light,
+Would plunge me into eternal night.
+So I vow to change, to grow, to strive,
+To keep this love, to keep us alive.
+
+For 23 years, your presence unknown,
+A truth I regret, seeds left unsown.
+I never dreamed love could feel this way,
+A bond unbroken, come what may.
+
+Each day I labor to cement this grace,
+Yet marvel that love’s work leaves no trace.
+For if the story ends, the pages close,
+The greatest ache is what no one knows.
+
+So I leave our fate to the stars above,
+To write the last chapter of this boundless love.
+`)
   },
 
   "im-not-sure-ive-been-at-all": {

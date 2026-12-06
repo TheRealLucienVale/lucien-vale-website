@@ -757,7 +757,7 @@ is the very life I grieve.
   )
 },
 
-  "a-cruel-kind-of-heaven": {
+  "cruel-kind-of-heaven": {
     title: "A Cruel Kind of Heaven",
     category: "POETRY",
     stanzas: makeQuatrains(`

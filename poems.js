@@ -333,7 +333,7 @@ Because I bled for you.. bled without end,
 And now you’re the one I’ll never bend.
 You’ll feel it forever, you’ll feel me inside,
 Like the storm you denied, the one you can’t hide.
-The knife’s broken now\\.. shattered, undone,
+The knife’s broken now.. shattered, undone,
 But I am still bleeding, I am still the one.
 So let the rain fall, let it bury the sky..
 ‘Cause when you think of me, girl,

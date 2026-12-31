@@ -22,3 +22,42 @@
 @media(max-width:900px){.home-book-preview{gap:5vw}.home-book-art{min-height:420px}.home-book-art .book-cover-image{height:370px}.section-shell{padding-left:8vw;padding-right:8vw}.hero{gap:4vw}.hero-art{min-height:420px}.archive-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:650px){.home-hero{min-height:540px;padding-top:75px;padding-bottom:35px}.home-hero h1{font-size:62px}.home-hero-bottom{gap:14px;margin-top:55px;font-size:8px}.home-book-preview{grid-template-columns:1fr;padding-top:70px;padding-bottom:75px;gap:38px}.home-book-art{min-height:420px}.home-book-art .book-cover-image{height:365px}.home-book-copy h2{font-size:46px}.nav a{font-size:12px}.footer-nav a{font-size:10px}.site-header{min-height:70px;padding:0 6vw}.wordmark-logo{width:56px;height:56px}.menu-toggle{display:block}.nav{display:none;position:absolute;top:69px;left:0;right:0;background:#091c19;padding:25px 7vw 30px;flex-direction:column;align-items:flex-start;gap:22px;border-bottom:1px solid var(--line)}.nav.open{display:flex}.section-shell{padding-left:7vw;padding-right:7vw}.hero{padding-top:65px;min-height:auto;grid-template-columns:1fr;gap:35px}.hero h1{font-size:54px}.hero-art{min-height:430px}.book-cover-image{height:390px;max-width:calc(100% - 32px)}.hero-bottom{font-size:7px;gap:12px;flex-wrap:wrap}.home-intro,.content-section{padding-top:75px;padding-bottom:80px}.intro-grid,.theme-grid,.newsletter-grid,.contact-grid,.book-feature{grid-template-columns:1fr}.intro-card{padding:28px;min-height:0}.page-hero{padding-top:75px;padding-bottom:55px}.page-hero h1{font-size:48px}.archive-grid{grid-template-columns:1fr}.archive-card{min-height:145px}.book-stage{min-height:440px}.book-stage .book-cover-image{height:365px}.signup-panel,.contact-panel{border-left:0;border-top:1px solid var(--line);padding:30px 0 0}.publication-card{margin-top:45px}.site-footer{padding:24px 7vw;flex-wrap:wrap}.footer-nav{width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+/* =========================================
+   UPCOMING COLLECTION COVER ARTWORK
+   ========================================= */
+
+.release-card {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.release-artwork {
+    width: 100%;
+    max-width: 180px;
+    margin: 0 auto 24px;
+}
+
+.release-artwork img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 2 / 3;
+    object-fit: contain;
+    border: 1px solid rgba(196, 154, 85, 0.55);
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.4),
+        0 0 15px rgba(196, 154, 85, 0.08);
+}
+
+.release-details {
+    width: 100%;
+}
+
+@media (max-width: 650px) {
+    .release-artwork {
+        max-width: 160px;
+        margin-bottom: 20px;
+    }
+}
